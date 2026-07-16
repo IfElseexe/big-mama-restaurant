@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Big Mama Gabriel Restaurant — Karshi, Abuja</title>
+<meta name="description" content="Big Mama Gabriel Restaurant — real home cooking in Navy Estate, Karshi, Abuja. Jollof, pounded yam, pastries and special orders. Order on WhatsApp: 08100699303.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23122E5F'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='serif'>B</text></svg>">
+<style>
+:root{
+  --navy:#122E5F; --navy-2:#0E2549; --navy-3:#0A1C39;
+  --white:#F6F8FC; --muted:#B9C6DE;
+  --gold:#E8B84B; --wa:#25D366;
+  --disp:'Permanent Marker',cursive; --body:'Nunito Sans',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--white);font-family:var(--body);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--disp);font-weight:400;letter-spacing:.02em}
+
+/* TOP */
+.top{position:sticky;top:0;z-index:50;background:var(--navy);border-bottom:1px solid rgba(255,255,255,.12)}
+.top-in{max-width:1040px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+.logo{font-family:var(--disp);font-size:1.2rem;color:var(--white)}
+.logo span{color:var(--gold)}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 22px;font-weight:800;font-size:.85rem;text-decoration:none;transition:transform .12s ease,opacity .12s ease}
+.pill:hover{transform:translateY(-2px)}
+.pill-white{background:var(--white);color:var(--navy)}
+.pill-wa{background:var(--wa);color:#fff}
+.pill svg{width:17px;height:17px;flex:none}
+
+/* HERO */
+.hero{padding:40px 0 56px;text-align:left;position:relative;overflow:hidden}
+.hero-plate{position:relative;width:min(78vw,420px);margin:6px auto 30px}
+.hero-plate img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;transform:rotate(-4deg);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.crumb{position:absolute;border-radius:50%;background:var(--gold);opacity:.85}
+.c1{width:10px;height:10px;right:-6%;top:22%}
+.c2{width:6px;height:6px;right:-11%;top:30%;opacity:.55}
+.c3{width:8px;height:8px;left:-8%;bottom:18%;opacity:.7}
+.hero h1{font-size:clamp(2rem,7.4vw,3.6rem);line-height:1.18;max-width:16ch}
+.hero-sub{color:var(--muted);font-size:1.05rem;max-width:52ch;margin:16px 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.open-line{color:var(--gold);font-weight:800;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* DEAL CARD (overlap style) */
+.dealwrap{position:relative;padding:0 0 60px}
+.deal-img{width:100%;max-height:420px;object-fit:cover}
+.deal-card{position:relative;margin:-90px auto 0;max-width:640px;background:var(--navy-2);border-radius:22px;padding:38px 30px;text-align:center;box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.deal-card h2{font-size:clamp(1.7rem,5.5vw,2.5rem)}
+.deal-card .sub{color:var(--muted);margin:10px 0 24px}
+.deal-card .price{font-family:var(--disp);color:var(--gold);font-size:2rem;margin-bottom:22px}
+
+/* SECTION HEADS */
+.sec{padding:64px 0}
+.sec-head{margin-bottom:34px}
+.sec-head h2{font-size:clamp(1.7rem,6vw,2.6rem)}
+.sec-head p{color:var(--muted);margin-top:8px}
+
+/* MENU */
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.mcard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:24px}
+.mcard h3{font-size:1.15rem;color:var(--gold);margin-bottom:14px}
+.mi{display:flex;align-items:baseline;gap:8px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.mi:last-child{border-bottom:none}
+.mi-name{font-weight:700;font-size:.95rem}
+.mi-note{display:block;font-size:.78rem;font-weight:400;color:var(--muted)}
+.mi-dots{flex:1}
+.mi-price{font-weight:800;white-space:nowrap;font-size:.92rem}
+.mi-order{font-size:.72rem;font-weight:800;color:var(--wa);text-decoration:none;white-space:nowrap;background:rgba(37,211,102,.12);border-radius:999px;padding:4px 12px}
+.mi-order:hover{background:rgba(37,211,102,.25)}
+.menu-note{text-align:center;color:var(--muted);font-size:.88rem;margin-top:24px}
+
+/* FLOATING PLATES GALLERY */
+.plates{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:34px 20px;padding-top:10px}
+.plate{text-align:center}
+.plate img{width:100%;max-width:230px;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 auto 14px;box-shadow:0 22px 44px rgba(0,0,0,.45);transition:transform .25s ease}
+.plate:nth-child(odd) img{transform:rotate(-3deg)}
+.plate:nth-child(even) img{transform:rotate(3deg)}
+.plate:hover img{transform:rotate(0) translateY(-6px)}
+.plate figcaption{font-family:var(--disp);font-size:1rem}
+
+/* WAYS ROWS */
+.ways{border-top:1px solid rgba(255,255,255,.12)}
+.way{display:flex;align-items:center;gap:20px;padding:26px 0;border-bottom:1px solid rgba(255,255,255,.12);text-decoration:none;transition:padding-left .15s ease}
+.way:hover{padding-left:8px}
+.way .ic{width:52px;height:52px;flex:none;border:1.5px solid var(--muted);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.35rem}
+.way .txt{flex:1;font-size:1.25rem;font-weight:700}
+.way .txt small{display:block;font-size:.82rem;color:var(--muted);font-weight:600}
+.way .arrow{color:var(--gold);font-size:1.5rem}
+
+/* VISIT */
+.visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.vcard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px;text-align:center}
+.vcard h3{font-size:1rem;margin:10px 0 8px;color:var(--gold)}
+.vcard p{font-size:.93rem;color:var(--muted)}
+.vcard a{font-weight:800;color:var(--white);text-decoration:underline;text-underline-offset:3px}
+.vcard .ic{font-size:1.5rem}
+
+footer{background:var(--navy-3);text-align:center;padding:38px 22px;margin-top:64px}
+footer .fbrand{font-family:var(--disp);font-size:1.25rem;margin-bottom:8px}
+footer p{font-size:.85rem;color:var(--muted)}
+
+.wa-float{position:fixed;bottom:20px;right:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.45)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+@media(min-width:760px){
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+  .hero-plate{margin:0}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <div class="logo">Big Mama <span>Gabriel</span></div>
+    <a class="pill pill-wa" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.2c1.9 1 4 1.6 4.7 1.6 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm6.6 16.9c-.3.8-1.6 1.5-2.3 1.6-.6.1-1.3.2-3.7-.8-3.1-1.3-5.1-4.4-5.3-4.6-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5l1 2.5c.1.2.1.4 0 .6l-.4.7-.6.6c-.2.2-.4.4-.2.7.2.4 1 1.7 2.2 2.7 1.5 1.4 2.8 1.8 3.2 2 .4.2.6.1.8-.1l1.3-1.5c.3-.3.5-.2.8-.1l2.4 1.1c.4.2.6.3.7.5.1.1.1.8-.2 1.6z"/></svg>
+      Order Now
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-plate">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/JOLLOF_RICE_WITH_CHICKEN.jpg?width=900" alt="A plate of Nigerian jollof rice with chicken" loading="eager">
+      <span class="crumb c1"></span><span class="crumb c2"></span><span class="crumb c3"></span>
+    </div>
+    <div>
+      <h1>Real home cooking, straight from Mama's pot</h1>
+      <p class="hero-sub">Hot jollof, fresh swallow and soups that taste like Sunday at home — plus pastries and special orders for your parties and celebrations. Navy Estate, Karshi, Abuja.</p>
+      <div class="hero-cta">
+        <a class="pill pill-white" href="#menu">See Menu</a>
+        <a class="pill pill-wa" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.2c1.9 1 4 1.6 4.7 1.6 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm6.6 16.9c-.3.8-1.6 1.5-2.3 1.6-.6.1-1.3.2-3.7-.8-3.1-1.3-5.1-4.4-5.3-4.6-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5l1 2.5c.1.2.1.4 0 .6l-.4.7-.6.6c-.2.2-.4.4-.2.7.2.4 1 1.7 2.2 2.7 1.5 1.4 2.8 1.8 3.2 2 .4.2.6.1.8-.1l1.3-1.5c.3-.3.5-.2.8-.1l2.4 1.1c.4.2.6.3.7.5.1.1.1.8-.2 1.6z"/></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+      <span class="open-line">Open every day · 8:00am – 9:00pm</span>
+    </div>
+  </div>
+</section>
+
+<section class="dealwrap">
+  <img class="deal-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jollof_rice_and_Dodo.jpg?width=1400" alt="Jollof rice with fried plantain" loading="lazy">
+  <div class="wrap">
+    <div class="deal-card">
+      <h2>The Big Mama Package Deal</h2>
+      <p class="sub">One plate of food — rice or swallow — with <strong>two meats</strong> and a bottle of water.</p>
+      <div class="price">₦3,000</div>
+      <a class="pill pill-white" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20the%20%E2%82%A63%2C000%20Package%20Deal%20please." target="_blank" rel="noopener">Order This Deal</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="menu" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Mama's Menu</h2>
+      <p>Cooked fresh daily. Tap "order" on any dish and it goes straight to our WhatsApp.</p>
+    </div>
+    <div class="menu-grid">
+
+      <div class="mcard">
+        <h3>Rice &amp; Mains</h3>
+        <div class="mi"><span class="mi-name">Jollof Rice</span><span class="mi-dots"></span><span class="mi-price">₦2,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Jollof%20Rice.">order</a></div>
+        <div class="mi"><span class="mi-name">Fried Rice</span><span class="mi-dots"></span><span class="mi-price">₦2,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Fried%20Rice.">order</a></div>
+        <div class="mi"><span class="mi-name">Coconut Rice</span><span class="mi-dots"></span><span class="mi-price">₦2,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Coconut%20Rice.">order</a></div>
+        <div class="mi"><span class="mi-name">Salad <span class="mi-note">fresh side salad</span></span><span class="mi-dots"></span><span class="mi-price">₦1,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Salad.">order</a></div>
+      </div>
+
+      <div class="mcard">
+        <h3>Swallow &amp; Soups</h3>
+        <div class="mi"><span class="mi-name">Pounded Yam <span class="mi-note">full plate with soup</span></span><span class="mi-dots"></span><span class="mi-price">₦4,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Pounded%20Yam.">order</a></div>
+        <div class="mi"><span class="mi-name">Amala <span class="mi-note">full plate with soup</span></span><span class="mi-dots"></span><span class="mi-price">₦4,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Amala.">order</a></div>
+        <div class="mi"><span class="mi-name">Semo</span><span class="mi-dots"></span><span class="mi-price">₦3,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Semo.">order</a></div>
+        <div class="mi"><span class="mi-name">Eba (Garri)</span><span class="mi-dots"></span><span class="mi-price">₦3,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Eba.">order</a></div>
+        <div class="mi"><span class="mi-name">Fufu</span><span class="mi-dots"></span><span class="mi-price">₦3,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Fufu.">order</a></div>
+      </div>
+
+      <div class="mcard">
+        <h3>Meats &amp; Fish</h3>
+        <div class="mi"><span class="mi-name">Goat Meat</span><span class="mi-dots"></span><span class="mi-price">₦1,000–1,500</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Goat%20Meat.">order</a></div>
+        <div class="mi"><span class="mi-name">Fried Fish</span><span class="mi-dots"></span><span class="mi-price">₦1,000–2,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Fried%20Fish.">order</a></div>
+        <div class="mi"><span class="mi-name">Chicken</span><span class="mi-dots"></span><span class="mi-price">₦2,500–3,500</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Chicken.">order</a></div>
+        <div class="mi"><span class="mi-name">Beef</span><span class="mi-dots"></span><span class="mi-price">₦500</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Beef.">order</a></div>
+      </div>
+
+      <div class="mcard">
+        <h3>Sides</h3>
+        <div class="mi"><span class="mi-name">Moi Moi</span><span class="mi-dots"></span><span class="mi-price">₦500</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Moi%20Moi.">order</a></div>
+        <div class="mi"><span class="mi-name">Agidi</span><span class="mi-dots"></span><span class="mi-price">₦500</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Agidi.">order</a></div>
+      </div>
+
+      <div class="mcard">
+        <h3>Pastries &amp; Snacks</h3>
+        <div class="mi"><span class="mi-name">Chin Chin</span><span class="mi-dots"></span><span class="mi-price">₦500–1,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Chin%20Chin.">order</a></div>
+        <div class="mi"><span class="mi-name">Puff Puff</span><span class="mi-dots"></span><span class="mi-price">₦500</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Puff%20Puff.">order</a></div>
+        <div class="mi"><span class="mi-name">Meat Pie</span><span class="mi-dots"></span><span class="mi-price">₦800</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Meat%20Pie.">order</a></div>
+        <div class="mi"><span class="mi-name">Cakes <span class="mi-note">made to order</span></span><span class="mi-dots"></span><span class="mi-price">ask us</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20ask%20about%20a%20cake%20order.">order</a></div>
+      </div>
+
+      <div class="mcard">
+        <h3>Drinks</h3>
+        <div class="mi"><span class="mi-name">Bottled Water</span><span class="mi-dots"></span><span class="mi-price">₦300</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20Bottled%20Water.">order</a></div>
+        <div class="mi"><span class="mi-name">Soft Drinks</span><span class="mi-dots"></span><span class="mi-price">₦500</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20order%20a%20Soft%20Drink.">order</a></div>
+        <div class="mi"><span class="mi-name">Assorted Drinks &amp; Juice</span><span class="mi-dots"></span><span class="mi-price">₦500–1,000</span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20What%20drinks%20do%20you%20have%20today%3F">order</a></div>
+      </div>
+
+      <div class="mcard">
+        <h3>Special Combos <span style="font-size:.68rem;color:var(--muted);font-family:var(--body)">· price discussed when ordering</span></h3>
+        <div class="mi"><span class="mi-name">Yam &amp; Egg</span><span class="mi-dots"></span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20Yam%20and%20Egg%20%E2%80%94%20how%20much%3F">order</a></div>
+        <div class="mi"><span class="mi-name">Chicken &amp; Chips</span><span class="mi-dots"></span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20Chicken%20and%20Chips%20%E2%80%94%20how%20much%3F">order</a></div>
+        <div class="mi"><span class="mi-name">Spaghetti</span><span class="mi-dots"></span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20Spaghetti%20%E2%80%94%20how%20much%3F">order</a></div>
+        <div class="mi"><span class="mi-name">Anything else you're craving</span><span class="mi-dots"></span><a class="mi-order" target="_blank" rel="noopener" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20Can%20you%20make%20something%20special%20for%20me%3F">just ask</a></div>
+      </div>
+
+    </div>
+    <p class="menu-note">Prices may vary slightly with market prices. Chat with us to confirm today's menu.</p>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>From Mama's Kitchen</h2></div>
+    <div class="plates">
+      <figure class="plate"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pounded_Yam_and_Egusi_Soup.jpg?width=600" alt="Pounded yam with egusi soup" loading="lazy"><figcaption>Pounded Yam &amp; Egusi</figcaption></figure>
+      <figure class="plate"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amala_and_Gbegiri_with_Ewedu_soup.jpg?width=600" alt="Amala with gbegiri and ewedu" loading="lazy"><figcaption>Amala &amp; Gbegiri</figcaption></figure>
+      <figure class="plate"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Assorted_meat_pepper_soup_at_Lagos_Island.jpg?width=600" alt="Assorted meat pepper soup" loading="lazy"><figcaption>Pepper Soup</figcaption></figure>
+      <figure class="plate"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Anwarah's_fried_Yam_and_egg_sauce.png?width=600" alt="Fried yam and egg sauce" loading="lazy"><figcaption>Yam &amp; Egg</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Ways to enjoy Big Mama's</h2></div>
+    <div class="ways">
+      <a class="way" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+        <span class="ic">💬</span>
+        <span class="txt">Order on WhatsApp<small>Send your order, we'll have it ready</small></span>
+        <span class="arrow">⟶</span>
+      </a>
+      <a class="way" href="tel:+2348100699303">
+        <span class="ic">📞</span>
+        <span class="txt">Call &amp; Collect<small>0810 069 9303 · pick up hot at the shop</small></span>
+        <span class="arrow">⟶</span>
+      </a>
+      <a class="way" href="https://www.google.com/maps/search/?api=1&query=Navy+Estate+Karshi+Abuja" target="_blank" rel="noopener">
+        <span class="ic">📍</span>
+        <span class="txt">Find the Restaurant<small>Shop L14–15, Navy Estate, Karshi, Abuja</small></span>
+        <span class="arrow">⟶</span>
+      </a>
+      <a class="way" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20want%20to%20discuss%20a%20special%20order%20for%20an%20event." target="_blank" rel="noopener">
+        <span class="ic">🎉</span>
+        <span class="txt">Parties &amp; Special Orders<small>Event trays, celebration cakes &amp; pastries — plan it in the chat</small></span>
+        <span class="arrow">⟶</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0;padding-bottom:0">
+  <div class="wrap">
+    <div class="visit-grid">
+      <div class="vcard"><div class="ic">🕗</div><h3>Opening Hours</h3><p>Every day<br><strong style="color:var(--white)">8:00am – 9:00pm</strong></p></div>
+      <div class="vcard"><div class="ic">📍</div><h3>Location</h3><p>Shop L14–15, Navy Estate, Karshi, Abuja</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&query=Navy+Estate+Karshi+Abuja" target="_blank" rel="noopener">Open in Google Maps</a></p></div>
+      <div class="vcard"><div class="ic">💬</div><h3>Order &amp; Enquiries</h3><p>WhatsApp / Call</p><p style="margin-top:6px"><a href="tel:+2348100699303">0810 069 9303</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fbrand">Big Mama Gabriel Restaurant</div>
+  <p>Real home cooking, straight from Mama's pot.</p>
+  <p style="margin-top:8px">© 2026 Big Mama Gabriel Restaurant · Shop L14–15, Navy Estate, Karshi, Abuja</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/2348100699303?text=Hello%20Big%20Mama!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.2c1.9 1 4 1.6 4.7 1.6 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm6.6 16.9c-.3.8-1.6 1.5-2.3 1.6-.6.1-1.3.2-3.7-.8-3.1-1.3-5.1-4.4-5.3-4.6-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5l1 2.5c.1.2.1.4 0 .6l-.4.7-.6.6c-.2.2-.4.4-.2.7.2.4 1 1.7 2.2 2.7 1.5 1.4 2.8 1.8 3.2 2 .4.2.6.1.8-.1l1.3-1.5c.3-.3.5-.2.8-.1l2.4 1.1c.4.2.6.3.7.5.1.1.1.8-.2 1.6z"/></svg>
+</a>
+
+</body>
+</html>
